@@ -1,9 +1,9 @@
 {
-  "imported_at": "2026-12-06T05:53:58.799613+00:00",
-  "airports": 86483,
+  "imported_at": "2026-12-07T06:20:32.074872+00:00",
+  "airports": 86492,
   "countries": 247,
-  "runway_airports": 42489,
-  "runways": 49942,
+  "runway_airports": 42490,
+  "runways": 49943,
   "invalid_coordinates_skipped": 0,
   "airport_source": "https://ourairports.com/data/",
   "airport_licence": "Public Domain",
@@ -11,12 +11,12 @@
   "geography_licence": "Public Domain",
   "files": {
     "airports.csv": {
-      "sha256": "cf0931a63cfc64146c6bc736897b62f52e71c60dfbb354d9f97bff884a07341f",
-      "bytes": 12775730
+      "sha256": "9cd57b5d5553a332a43d44e69eb2f0c893c64cc8a0d19c8391b912c5d4783f39",
+      "bytes": 12776833
     },
     "runways.csv": {
-      "sha256": "f4f8e63eb332c5c3438875639005459392a99341c513f826a85b1b75e651928d",
-      "bytes": 4092705
+      "sha256": "1978bbf25835dda126fb8e33869b6755514bdb07f7949a209004ba79007dfcf6",
+      "bytes": 4092764
     },
     "countries.csv": {
       "sha256": "2a9dbee691125b0cdb8ceb5fe227c48c903f99c488963b8e53e2ab366521c639",
